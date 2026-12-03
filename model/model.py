@@ -54,12 +54,20 @@ class Model:
         """
         # TODO
 
+        return self.G.degree(node)
+
+
+
     def get_num_connected_components(self):
         """
         Restituisce il numero di componenti connesse del grafo.
         :return: numero di componenti connesse
         """
         # TODO
+
+        return nx.connected_components(self.G)
+
+
 
     def get_reachable(self, start):
         """
