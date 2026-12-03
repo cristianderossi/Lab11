@@ -1,4 +1,3 @@
-from unittest import result
 
 from database.DB_connect import DBConnect
 from model.tratta import Tratta
@@ -27,15 +26,17 @@ class DAO:
 
     try:
 
-        query= "Select id from Stazione"
+        query= "Select * from Stazione"
         cursor.execute(query)
         for row in cursor:
             stazione=Stazione(
-                id=row[0],
-                nome=row[1],
-                localita=row[2])
+                id=row['id'],
+                nome=row['nome'],
+                localita=row['localita'],)
 
         result.append(stazione)
+        return result
+
 
     finally:
         cursor.close()
