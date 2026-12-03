@@ -15,6 +15,28 @@ class Model:
         """
         # TODO
 
+        if self.G is None:
+            self.G = nx.Graph()
+
+
+
+        self.G.clear()
+
+        self._node=DAO.get_stazione()
+        self.G.add_nodes_from(self._node)
+
+        self.edges=DAO.get_stazione()
+
+
+
+
+
+
+
+
+
+
+
 
 
 
