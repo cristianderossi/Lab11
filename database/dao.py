@@ -51,7 +51,7 @@ class DAO:
 
    cursor =cnx.cursor(dictionary=True)
    try:
-      query= "Select * from Tratta Where anno> 1949 and anno<1949 order by anno"
+      query= "Select * from Tratta Where anno> 1949 and anno<2024 order by anno"
       cursor.execute(query)
       for row in cursor:
           tratta=Tratta(
@@ -68,6 +68,9 @@ class DAO:
       cursor.close()
       cnx.close()
    return result
+
+
+
 
 
 
