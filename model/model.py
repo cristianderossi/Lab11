@@ -69,7 +69,7 @@ class Model:
 
 
 
-    def get_reachable_dfs_tree(self, start):
+    def get_reachable(self, start):
         """
         Deve eseguire almeno 2 delle 3 tecniche indicate nella traccia:
         * Metodi NetworkX: `dfs_tree()`, `bfs_tree()`
