@@ -1,5 +1,6 @@
 import networkx as nx
 from database.dao import DAO
+from model import tratta
 
 
 class Model:
@@ -22,8 +23,24 @@ class Model:
 
         self.G.clear()
 
-        self._node=DAO.get_stazione()
-        self.edges=DAO.get_tratta(anno_utente=year)
+        stazioni=DAO.get_stazione()
+        tratte=DAO.get_tratta(anno_utente=year)
+
+
+        id_stazioni={}
+        for s in stazioni:
+            id_stazioni[s.id]=s
+
+        for t in tratte:
+            s1=id_stazioni[t.id_stazione1]
+            s2=id_stazioni[t.id_stazione2]
+            self.G.add_edge(s1,s2)
+
+
+
+
+
+
 
 
 
