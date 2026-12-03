@@ -1,3 +1,4 @@
+from unittest import result
 
 from database.DB_connect import DBConnect
 from model.tratta import Tratta
@@ -17,25 +18,27 @@ class DAO:
 
        return None
 
-    cursor =cnx.cursor(dictionary=True)
+   cursor =cnx.cursor(dictionary=True)
 
-    try:
+   try:
 
-             query= "Select * from Stazione"
-             cursor.execute(query)
-             for row in cursor:
-                 stazione=Stazione(
-                     id=row['id'],
-                     nome=row['nome'],
-                     localita=row['localita'])
+      query= "Select * from Stazione"
+      cursor.execute(query)
+        for row in cursor:
+           stazione=Stazione(
+             id=row['id'],
+              nome=row['nome'],
+              localita=row['localita'])
 
      result.append(stazione)
-    return result
 
 
-    finally:
-    cursor.close()
-    cnx.close()
+
+   finally:
+     cursor.close()
+     cnx.close()
+
+   return result
 
 
 
