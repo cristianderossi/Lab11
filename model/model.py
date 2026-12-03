@@ -19,8 +19,6 @@ class Model:
         if self.G is None:
             self.G = nx.Graph()
 
-
-
         self.G.clear()
 
         stazioni=DAO.get_stazione()
@@ -35,37 +33,6 @@ class Model:
             s1=id_stazioni[t.id_stazione1]
             s2=id_stazioni[t.id_stazione2]
             self.G.add_edge(s1,s2)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
