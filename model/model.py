@@ -65,11 +65,11 @@ class Model:
         """
         # TODO
 
-        return nx.connected_components(self.G)
+        return nx.number_connected_components(self.G)
 
 
 
-    def get_reachable(self, start):
+    def get_reachable_dfs_tree(self, start):
         """
         Deve eseguire almeno 2 delle 3 tecniche indicate nella traccia:
         * Metodi NetworkX: `dfs_tree()`, `bfs_tree()`
@@ -87,3 +87,20 @@ class Model:
         """
 
         # TODO
+
+        albero=nx.dfs_tree(self.G,start)
+
+        raggiungibili=list(albero.nodes())
+
+        raggiungibili.remove(start)
+
+        return raggiungibili
+
+
+
+
+
+
+
+
+
