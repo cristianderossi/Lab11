@@ -25,7 +25,14 @@ class Model:
         self._node=DAO.get_stazione()
         self.G.add_nodes_from(self._node)
 
-        self.edges=DAO.get_stazione()
+        self.edges=DAO.get_tratta(anno_utente=year)
+
+
+
+
+
+
+
 
 
 
