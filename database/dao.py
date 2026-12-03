@@ -24,11 +24,11 @@ class DAO:
 
       query= "Select * from Stazione"
       cursor.execute(query)
-        for row in cursor:
-           stazione=Stazione(
-             id=row['id'],
-              nome=row['nome'],
-              localita=row['localita'])
+      for row in cursor:
+          stazione=Stazione(
+            id=row['id'],
+            nome=row['nome'],
+            localita=row['localita'])
 
      result.append(stazione)
 
