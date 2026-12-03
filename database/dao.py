@@ -42,7 +42,7 @@ class DAO:
 
 
  @staticmethod
- def get_tratta() -> Tratta:
+ def get_tratta(anno_utente) -> Tratta:
    cnx = DBConnect.get_connection()
    result=[]
    if cnx is None:
@@ -51,8 +51,8 @@ class DAO:
 
    cursor =cnx.cursor(dictionary=True)
    try:
-      query= "Select * from Tratta Where anno==%s"
-      cursor.execute(query,('anno_utente'))
+      query= "Select * from Tratta Where anno<=%s"
+      cursor.execute(query,('anno_utente,'))
       for row in cursor:
           tratta=Tratta(
             id=row['id'],
