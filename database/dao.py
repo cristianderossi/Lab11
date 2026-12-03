@@ -20,7 +20,7 @@ def get_stazione(self) -> Stazione:
     if cnx is None:
          print("Database non trovato")
 
-        return None
+         return None
 
     cursor =cnx.cursor(dictionary=True)
 
@@ -39,6 +39,8 @@ def get_stazione(self) -> Stazione:
     finally:
         cursor.close()
         cnx.close()
+
+
 
 
 
