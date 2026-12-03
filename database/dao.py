@@ -35,9 +35,8 @@ class DAO:
 
 
    finally:
-     cursor.close()
-     cnx.close()
-
+   cursor.close()
+   cnx.close()
    return result
 
 
