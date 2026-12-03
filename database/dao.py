@@ -11,7 +11,8 @@ class DAO:
         """
     # TODO
 
-def get_stazione(self) -> Stazione:
+@staticmethod
+ def get_stazione() -> Stazione:
 
     cnx = DBConnect.get_connection()
     result=[]
@@ -34,7 +35,7 @@ def get_stazione(self) -> Stazione:
                 nome=row[1],
                 localita=row[2])
 
-            result.append(stazione)
+        result.append(stazione)
 
     finally:
         cursor.close()
