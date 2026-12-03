@@ -48,6 +48,8 @@ class Model:
 
 
 
+
+
     def get_nodes(self):
         """
         Restituisce la lista delle stazioni presenti nel grafo.
