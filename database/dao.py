@@ -6,8 +6,8 @@ from model.stazione import Stazione
 
 class DAO:
 
-@staticmethod
-def get_stazione() -> Stazione:
+ @staticmethod
+ def get_stazione() -> Stazione:
 
    cnx = DBConnect.get_connection()
    result=[]
@@ -27,10 +27,10 @@ def get_stazione() -> Stazione:
                  stazione=Stazione(
                      id=row['id'],
                      nome=row['nome'],
-                     localita=row['localita'],)
+                     localita=row['localita'])
 
      result.append(stazione)
-     return result
+    return result
 
 
     finally:
