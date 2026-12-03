@@ -11,7 +11,7 @@ class DAO:
         """
     # TODO
 
-@staticmethod
+ @staticmethod
  def get_stazione() -> Stazione:
 
     cnx = DBConnect.get_connection()
