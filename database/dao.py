@@ -30,14 +30,15 @@ class DAO:
             nome=row['nome'],
             localita=row['localita'])
 
-     result.append(stazione)
+          result.append(stazione)
 
 
 
    finally:
-   cursor.close()
-   cnx.close()
+    cursor.close()
+    cnx.close()
    return result
+
 
 
 
