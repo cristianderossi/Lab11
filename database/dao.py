@@ -52,7 +52,7 @@ class DAO:
    cursor =cnx.cursor(dictionary=True)
    try:
       query= "Select * from Tratta Where anno<=%s"
-      cursor.execute(query,('anno_utente,'))
+      cursor.execute(query,(anno_utente,))
       for row in cursor:
           tratta=Tratta(
             id=row['id'],
