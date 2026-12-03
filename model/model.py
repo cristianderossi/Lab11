@@ -15,12 +15,19 @@ class Model:
         """
         # TODO
 
+
+
+
+
     def get_nodes(self):
         """
         Restituisce la lista delle stazioni presenti nel grafo.
         :return: lista delle stazioni presenti nel grafo.
         """
         # TODO
+
+        return self.G.nodes()
+
 
     def get_num_neighbors(self, node):
         """
