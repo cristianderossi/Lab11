@@ -51,8 +51,8 @@ class DAO:
 
    cursor =cnx.cursor(dictionary=True)
    try:
-      query= "Select * from Tratta Where anno> 1949 and anno<2024 order by anno"
-      cursor.execute(query)
+      query= "Select * from Tratta Where anno==%s"
+      cursor.execute(query,('anno_utente'))
       for row in cursor:
           tratta=Tratta(
             id=row['id'],
